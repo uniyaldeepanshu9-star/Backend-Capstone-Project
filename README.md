@@ -81,4 +81,4 @@ See **DEPLOY.md** for deployment steps (Atlas + Render + Vercel).
 
 ## Live links
 - Frontend: https://backend-capstone-project-six.vercel.app
-- Backend API: https://careerconnect-api-nhpn.onrender.com
+- Backend API: https://careerconnect-api-nhpn.onrender.com/api/health
