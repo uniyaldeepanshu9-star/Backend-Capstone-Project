@@ -78,3 +78,7 @@ bcrypt password hashing, JWT auth, backend role + ownership checks, private resu
 Resumes (PDF, max 3 MB) are stored in MongoDB, so they survive redeploys. Forgot-password has no email server: with `DEMO_RESET_LINK=true` the reset link is shown on screen (demo only; disable in real use).
 
 See **DEPLOY.md** for deployment steps (Atlas + Render + Vercel).
+
+## Live links
+- Frontend: https://backend-capstone-project-six.vercel.app
+- Backend API: https://careerconnect-api-nhpn.onrender.com
